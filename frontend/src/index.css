@@ -1,14 +1,14 @@
 :root {
   --bg-page: #f7f7f7;
   --bg-surface: #ffffff;
-  --primary: #000000;
-  --primary-dark: #000000;
-  --primary-soft: #f2f2f2;
-  --danger: #000000;
-  --danger-dark: #000000;
-  --success: #000000;
-  --text-main: #000000;
-  --text-muted: #525252;
+  --primary: #2b2b2b;
+  --primary-dark: #1f1f1f;
+  --primary-soft: #f0f0f0;
+  --danger: #2b2b2b;
+  --danger-dark: #1f1f1f;
+  --success: #2b2b2b;
+  --text-main: #222222;
+  --text-muted: #666666;
   --border-color: #e5e5e5;
   --radius-md: 8px;
   --radius-lg: 12px;
@@ -188,9 +188,9 @@ h3,
   color: var(--primary);
 }
 
-/* Sub-header banner (plain black & white) */
+/* Sub-header banner (dimmed charcoal & white) */
 .page-banner {
-  background: #000000;
+  background: #242424;
   color: #ffffff;
   padding: 22px 0;
 }
@@ -269,8 +269,8 @@ h3,
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: #262626;
-  border-color: #262626;
+  background: #3d3d3d;
+  border-color: #3d3d3d;
 }
 
 .btn-outline {
@@ -288,7 +288,7 @@ h3,
 .btn-danger {
   background: #ffffff;
   color: var(--danger);
-  border-color: #262626;
+  border-color: #525252;
 }
 
 .btn-danger:hover:not(:disabled) {
@@ -1020,14 +1020,14 @@ h3,
 }
 
 .modal-icon-success {
-  background: #111111;
+  background: #2b2b2b;
   color: #ffffff;
 }
 
 .modal-icon-danger {
   background: #ffffff;
-  color: #111111;
-  border: 2px solid #111111;
+  color: #2b2b2b;
+  border: 2px solid #2b2b2b;
 }
 
 .modal-icon-info {
@@ -1052,9 +1052,9 @@ h3,
   gap: 12px;
 }
 
-/* Footer (plain black & white) */
+/* Footer (dimmed charcoal & white) */
 .site-footer {
-  background: #000000;
+  background: #242424;
   color: rgba(255, 255, 255, 0.9);
   margin-top: auto;
 }

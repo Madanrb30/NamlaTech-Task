@@ -9,6 +9,9 @@ frontend/.env
 # Production builds
 frontend/dist/
 
+# Tests (kept local only)
+backend/tests/
+
 # Uploaded images (generated/uploaded at runtime)
 backend/uploads/*
 !backend/uploads/.gitkeep

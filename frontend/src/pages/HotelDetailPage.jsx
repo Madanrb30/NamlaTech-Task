@@ -16,7 +16,7 @@ import {
 
 const hotelMarkerIcon = L.divIcon({
   className: 'custom-map-pin',
-  html: `<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;background:#111111;border:3px solid #ffffff;transform:rotate(-45deg);box-shadow:0 3px 10px rgba(0,0,0,0.4);"></div>`,
+  html: `<div style="width:28px;height:28px;border-radius:50% 50% 50% 0;background:#2b2b2b;border:3px solid #ffffff;transform:rotate(-45deg);box-shadow:0 3px 10px rgba(0,0,0,0.35);"></div>`,
   iconSize: [28, 28],
   iconAnchor: [14, 28],
   popupAnchor: [0, -28],
@@ -24,7 +24,7 @@ const hotelMarkerIcon = L.divIcon({
 
 const userMarkerIcon = L.divIcon({
   className: 'custom-user-pin',
-  html: `<div style="width:18px;height:18px;border-radius:50%;background:#ffffff;border:4px solid #111111;box-shadow:0 0 0 4px rgba(0,0,0,0.22);"></div>`,
+  html: `<div style="width:18px;height:18px;border-radius:50%;background:#ffffff;border:4px solid #2b2b2b;box-shadow:0 0 0 4px rgba(0,0,0,0.18);"></div>`,
   iconSize: [18, 18],
   iconAnchor: [9, 9],
   popupAnchor: [0, -10],
