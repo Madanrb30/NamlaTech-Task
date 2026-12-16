@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains DB password - never commit)
+.env
+backend/.env
+frontend/.env
+
+# Production builds
+frontend/dist/
+
+# Uploaded images (generated/uploaded at runtime)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
